@@ -11,3 +11,73 @@ Blank workspace for your own reasoning. Add entries only as you make decisions.
 - Alternative considered / trade-off:
 - Remaining uncertainty:
 - What would cause me to revise this:
+
+## Discovery data-quality exclusions
+
+- Date / version: 2026-11-12 / discovery preparation v1
+- Question or ambiguity: How should an unusable blank narrative and two exact duplicate exports be handled without altering the source data?
+- Evidence inspected: `F0168` has blank `text`. `F0177` matches `F0002` on every field except `feedback_id`. `F0178` matches `F0012` on every field except `feedback_id`.
+- Decision and reason: Keep `data/raw/feedback.csv` unchanged. Exclude `F0168` from the derived analysis table because no semantic content is available. Exclude `F0177` and `F0178` as exact duplicates, retaining the first lower-ID records `F0002` and `F0012` as canonical records.
+- Alternative considered / trade-off: Keeping all rows would preserve export volume but would count identical exported content twice. Deleting raw rows would lose provenance and reproducibility.
+- Remaining uncertainty: These decisions apply only to the three reviewed records. Repeated generic text under different source records is not automatically a duplicate.
+- What would cause me to revise this: Recovering source text for `F0168`, or source-system evidence that either duplicate export represents a distinct event that must be counted separately.
+
+## Judgment review batch 1: sparse and questionable-scope feedback
+
+- Date / version: 2026-11-12 / discovery preparation v2
+- Question or ambiguity: Should `F0175`, `F0176`, and `F0173` remain eligible for analysis when their text is empty-like, possibly out of scope, or does not establish product use?
+- Evidence inspected: `F0175` contains only `N/A`. `F0176` says the purchase was from a different shop and has no order or customer link. `F0173` says the box has not been opened and has no order or customer link.
+- Decision and reason: Exclude `F0175` from semantic analysis because it contains no substantive feedback, while retaining it in the quality-decision register as a pipeline and survey-engagement exception. Retain `F0176` for future analysis but keep its business scope and attribution under investigation. Retain `F0173` in the analysis dataset, while recording that it does not establish product use and may not support meaningful product-experience sentiment or taxonomy insight.
+- Alternative considered / trade-off: Excluding all three would create a cleaner semantic corpus but would hide potentially useful signals about scope control, survey completion, and the difference between an export source and an experienced product. Including all three without limitations would overstate their interpretability.
+- Remaining uncertainty: The sandbox provides no source-system evidence to resolve whether `F0176` belongs to this business. Sentiment and taxonomy eligibility rules have not yet been designed, so retention in the analysis dataset does not predetermine later classification treatment.
+- What would cause me to revise this: Source-system confirmation of `F0176` attribution, recovered substantive survey text for `F0175`, or a later documented eligibility rule for sentiment or taxonomy analysis.
+
+## Judgment review batch 2: substantive feedback with customer but no order link
+
+- Date / version: 2026-11-12 / discovery preparation v3
+- Question or ambiguity: Can substantive feedback support text analysis when `customer_id` is present but `order_id` is missing?
+- Evidence inspected: `F0021`, `F0063`, and `F0095` are the only current records with a blank `order_id`, a nonblank `customer_id`, and substantive non-sentinel text. Their narratives contain usable feedback, but no order can be verified from these two fields.
+- Decision and reason: Retain all three records for taxonomy and sentiment analysis with an `include_with_limitation` quality disposition. Do not use them for order-, product-, journey-, or cost-level attribution. In a real source system, route them for linkage recovery rather than inferring an order from narrative content.
+- Alternative considered / trade-off: Excluding them would produce a fully order-linked corpus but discard substantive customer language. Including them without a limitation could cause unsupported operational or financial attribution.
+- Remaining uncertainty: The correct order and product are unavailable in this sandbox. Retention for text analysis does not authorize filling those missing fields.
+- What would cause me to revise this: Verified source-system linkage, evidence that the text is out of scope, or a later analysis whose unit of observation requires complete order linkage.
+
+## Judgment review batch 3: missing customer and order linkage
+
+- Date / version: 2026-11-12 / discovery preparation v4
+- Question or ambiguity: How should `F0167`, `F0169`, `F0170`, `F0171`, `F0172`, and `F0174` be handled when both `customer_id` and `order_id` are blank?
+- Evidence inspected: Each record contains nonblank customer language but has no customer or order linkage. `F0170`, for example, contains a cancellation request but cannot be connected to an order in the supplied tables.
+- Decision and reason: Retain all six records in taxonomy and sentiment scope with an `include_with_linkage_exception` quality disposition. Do not infer missing identifiers or use the records for customer-, order-, product-, journey-, or cost-level attribution. Add them to an exceptions ledger for investigation. Treat a pipeline or export linkage problem as a working hypothesis rather than an observed cause.
+- Alternative considered / trade-off: Excluding the records would remove potentially useful customer language and hide an operational data-quality problem. Including them without limitations would create unsupported attribution and an incomplete end-to-end analysis.
+- Remaining uncertainty: Missing linkage could result from an integration defect, source configuration, anonymous feedback, timing, or another process not represented in this sandbox. Taxonomy and sentiment eligibility does not guarantee that every record will contain enough evidence for a non-neutral classification.
+- What would cause me to revise this: Recovered customer or order links, confirmation that a record is intentionally anonymous or out of scope, or a later documented eligibility rule that excludes a specific type of interaction.
+
+## Judgment review batch 4: product-review exports for cancelled orders
+
+- Date / version: 2026-11-12 / discovery preparation v5
+- Question or ambiguity: Should `F0015` and `F0032` remain eligible when their source is `product_review` but their linked orders were cancelled before delivery?
+- Evidence inspected: `F0015` contains a request to cancel one item after ordering a larger version and links to cancelled order `O00005`. `F0032` describes an in-stock expectation followed by a one-month estimate change and links to cancelled order `O00010`. Neither order has a delivered date.
+- Decision and reason: Retain both records in taxonomy and sentiment scope because the cancellation intent and pre-delivery order experience are informative. Do not treat the source label or rating as proof of product use or product-experience sentiment. Preserve their order linkage for possible later operational analysis.
+- Alternative considered / trade-off: Excluding them would make the review source more consistent with product-use feedback but would discard useful evidence about the purchase and cancellation journey. Including them without a boundary could misattribute order-experience feedback to product performance.
+- Remaining uncertainty: The current sandbox can support linked descriptive analysis later, but the narratives alone do not establish complete operational cost, causality, preventability, or savings. Real-world cost analysis would require complete event and accounting data at the correct grain.
+- What would cause me to revise this: Evidence that either export is out of scope, a later sentiment eligibility rule specific to product use, or a later analysis whose defined population excludes cancelled orders.
+
+## Judgment review batch 5: narrative delivery history beyond structured dates
+
+- Date / version: 2026-11-12 / discovery preparation v6
+- Question or ambiguity: Should `F0012`, `F0013`, `F0014`, `F0032`, and `F0033` remain eligible when their narratives describe missed appointments or changed estimates that the single structured promised and delivered dates cannot reconstruct?
+- Evidence inspected: `F0012`, `F0013`, and `F0014` all link to order `O00004` and describe the same broader delivery journey across survey, care, and claim touchpoints. `F0032` and `F0033` link to cancelled order `O00010` and describe a changed estimate. The order table contains only one promised date and, where applicable, one delivered date; it contains no attempt-level history.
+- Decision and reason: Retain all five records in taxonomy and sentiment scope. Treat their narratives as evidence of the reported customer experience while recording that the structured order dates cannot verify or reconstruct every delivery attempt or prior estimate. Once a taxonomy exists, its outputs may help prioritize linked claims or operational records for further investigation.
+- Alternative considered / trade-off: Excluding these records would privilege simplified structured fields over richer customer narratives. Treating every row as an independent incident would inflate the apparent frequency of problems described across the same journey.
+- Remaining uncertainty: The exact attempt sequence and earlier promises cannot be verified from these two tables. `F0012`, `F0013`, and `F0014` are separate touchpoints but not necessarily separate underlying failures. Taxonomy signals can support investigation but do not prove a claim cause or operational defect.
+- What would cause me to revise this: Access to event-level delivery history, evidence of incorrect linkage, or later analysis rules that define a different incident or journey grain.
+
+## Judgment review batch 6: repeated text across distinct source records
+
+- Date / version: 2026-11-12 / discovery preparation v7
+- Question or ambiguity: Should exact repeated text under different source records be deduplicated or retained?
+- Evidence inspected: Twenty-three unresolved records share exact normalized text with another record, but their source records and, for the care summaries, their linked orders differ. Twenty-two are agent-style care follow-up summaries using three repeated phrases. `F0075` is a sparse direct survey response (`Fine.`) that matches unlinked review `F0167`.
+- Decision and reason: Retain all records as separate touchpoints and flag them as template-like or sparse repeated text. Do not automatically deduplicate them because the source records and journeys differ. Do not treat the repeated rows as independent underlying incidents without journey review. Exclude the agent-authored care summaries from the first direct-customer sentiment run while retaining them for later operational taxonomy and journey analysis.
+- Alternative considered / trade-off: Deduplicating by text would reduce boilerplate volume but would erase distinct operational touchpoints. Treating every repeated row as an independent issue would inflate incident and theme frequency.
+- Remaining uncertainty: Identical wording could reflect templates, separate legitimate follow-ups, or an export process not fully represented in the sandbox. The exact incident relationship must be resolved at the journey or source-record grain, not from text equality alone.
+- What would cause me to revise this: Source-system evidence that any records are duplicate exports, or a later analysis definition that intentionally excludes template-like summaries from its population.

@@ -1,0 +1,2 @@
+"classification","check_id","table","record_id","related_record_ids","field","observed_value","basis","evidence"
+"deterministic_failure","feedback_missing_text","feedback","F0168","","text","<blank>","A blank narrative is unusable for semantic feedback analysis; this does not infer why it is blank.","source=post_delivery_survey; source_record_id=EXT0168; submitted_at=2026-09-20; order_id=<blank>; customer_id=<blank>; rating=<blank>/<blank>; text=""<blank>"""
