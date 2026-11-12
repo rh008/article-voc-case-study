@@ -1,0 +1,17 @@
+claim_id,order_id,customer_id,opened_date,closed_date,claim_text
+CL0002,O00002,C0002,2026-04-05,2026-04-09,Corner of tabletop compressed. Photos show torn outer carton in the same location. Replacement top shipped; original collected.
+CL0004,O00004,C0004,2026-04-13,2026-04-17,Delivery fee reimbursement requested following two missed appointments. Fee refunded; no product replacement.
+CL0006,O00006,C0006,2026-04-21,2026-04-25,Return requested: colour preference. Item inspected on collection; no damage observed. Standard return fee applied.
+CL0007,O00007,C0007,2026-04-25,2026-04-29,Open seam on outer arm after six weeks. Photo reviewed; repair appointment approved.
+CL0009,O00009,C0009,2026-05-03,2026-05-07,Returned item received at warehouse. Refund released manually after receipt reconciliation.
+CL0012,O00012,C0012,2026-05-15,2026-05-19,Assembly difficulty reported. Photos inconclusive; customer declined a service visit after completing assembly. Goodwill credit issued.
+CL0014,O00014,C0014,2026-05-23,2026-05-27,Drawer remains difficult to open after adjustment. Customer accepted a partial refund and retained item.
+CL0015,O00015,C0015,2026-05-27,2026-05-31,Broken chair leg on arrival. Carton condition not recorded. Full replacement shipped; damaged unit collected.
+CL0017,O00017,C0017,2026-06-04,,Cushion movement persists after advice. Technician visit approved; outcome pending.
+CL0018,O00018,C0018,2026-06-08,2026-06-12,Missing shade fastener on unpacking. Small part dispatched by parcel.
+CL0020,O00020,C0020,2026-06-16,,Odour reported after unpacking. No inspection completed. Case remains open awaiting customer update.
+CL0021,O00021,C0021,2026-06-20,2026-06-24,Replacement cover colour mismatch reported. Second replacement cover approved; original issue not resolved.
+CL0023,O00023,C0023,2026-06-28,,Finish peeling reported. Photos received; cause and warranty eligibility not yet determined. No remedy approved.
+CL0024,O00024,C0024,2026-07-02,2026-07-06,Failed access at delivery. Item returned unopened. Standard return fee applied.
+CL0026,O00026,C0026,2026-07-10,,Uneven cushion compression reported. Awaiting additional evidence; no decision recorded.
+CL0030,O00030,C0030,2026-07-26,2026-07-30,Rough unfinished edge on underside reported. Customer retained item with goodwill credit; no inspection.

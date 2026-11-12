@@ -1,0 +1,5 @@
+claim_id,order_id,customer_id,opened_date,closed_date,claim_text
+CL0033,O00033,C0033,2026-10-07,,Loose arm reported. Evidence inaccessible in support interface; assessment pending.
+CL0035,O00035,C0035,2026-10-11,2026-10-15,Third missing-hardware contact. Verified part kit dispatched after manual check; previous shipments did not resolve issue.
+CL0038,O00038,C0038,2026-10-17,,Fabric snagging reported with pet use. Assessment pending; no coverage decision.
+CL0039,O00039,C0039,2026-10-19,2026-10-23,Delivery fee refunded following missed appointment. Customer disputes adequacy of remedy.

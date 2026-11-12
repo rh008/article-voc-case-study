@@ -1,0 +1,2 @@
+assumption_id,name,value,unit,basis
+A001,loaded_support_cost_per_minute,0.8,CAD/minute,Fictional fully loaded handling rate; analyst may vary in sensitivity analysis.

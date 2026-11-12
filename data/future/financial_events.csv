@@ -1,0 +1,4 @@
+transaction_id,order_id,claim_id,transaction_date,entry_type,amount_cad,currency
+T0022,O00035,CL0035,2026-10-14,remedy_cost,24,CAD
+T0023,O00039,CL0039,2026-10-22,delivery_fee_refund,49,CAD
+T0024,O00039,CL0039,2026-10-22,remedy_cost,70,CAD

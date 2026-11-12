@@ -1,0 +1,55 @@
+contact_id,order_id,customer_id,contact_date,channel,handling_minutes,interaction_text
+CT0001,O00001,C0001,2026-04-01,phone,22,Customer asked whether the seat cushions normally soften with use. Sent care information; no return requested.
+CT0002,O00002,C0002,2026-04-05,chat,11,Customer sent photos of a dented tabletop. Replacement approved. Customer called again to ask when the old top would be collected.
+CT0003,O00002,C0002,2026-04-06,phone,6,Customer referred to the earlier conversation and asked when the next step would happen.
+CT0004,O00003,C0003,2026-04-09,email,22,Asked for an electronic copy of the invoice for a moving expense claim. Invoice provided.
+CT0005,O00004,C0004,2026-04-13,phone,8,Customer contacted us twice about rescheduled delivery. Carrier could not confirm why the second appointment was missed. Refunded delivery fee.
+CT0006,O00004,C0004,2026-04-14,phone,8,Customer followed up asking for an update on the existing case. No new issue recorded.
+CT0007,O00004,C0004,2026-04-15,phone,15,Follow-up on the same request. Agent reviewed previous notes and sent the current status.
+CT0008,O00005,C0005,2026-04-17,chat,8,Customer requested cancellation of the smaller item after ordering a larger version from our store. Warehouse confirmed shipment had not started.
+CT0009,O00006,C0006,2026-04-21,chat,28,Customer requested return because colour did not suit the room. Offered swatches; customer chose a return under the standard policy.
+CT0010,O00006,C0006,2026-04-22,email,8,Follow-up on the same request. Agent reviewed previous notes and sent the current status.
+CT0011,O00007,C0007,2026-04-25,phone,6,Customer reported stitching coming apart. Requested a close-up photo and order number; customer replied with photos the next day.
+CT0012,O00007,C0007,2026-04-26,chat,11,Customer referred to the earlier conversation and asked when the next step would happen.
+CT0013,O00008,C0008,2026-04-29,email,8,Customer asked if replacement felt pads are sold separately. Sent compatible options.
+CT0014,O00009,C0009,2026-05-03,phone,6,Customer followed up on returned item three times. Warehouse receipt had not synced to the refund queue. Refund issued after manual verification.
+CT0015,O00009,C0009,2026-05-04,email,22,Customer followed up asking for an update on the existing case. No new issue recorded.
+CT0016,O00009,C0009,2026-05-05,email,15,Follow-up on the same request. Agent reviewed previous notes and sent the current status.
+CT0017,O00010,C0010,2026-05-07,phone,28,Customer asked to cancel after shipment estimate changed. Offered an alternative in stock; customer declined and requested a refund.
+CT0018,O00011,C0011,2026-05-11,chat,15,Customer asked for packaging removal. Order was booked with doorstep delivery; explained service options. Customer said the wording at checkout was unclear.
+CT0019,O00012,C0012,2026-05-15,phone,15,Customer said mounting holes appeared misaligned. Asked for photos before advising any modifications. Customer later said they had assembled it themselves.
+CT0020,O00012,C0012,2026-05-16,email,28,Follow-up on the same request. Agent reviewed previous notes and sent the current status.
+CT0021,O00013,C0013,2026-05-19,chat,15,Customer asked if the dark patch in the wood was normal. Shared natural material guidance; customer said they liked it.
+CT0022,O00014,C0014,2026-05-23,email,11,Customer reported drawer resistance. Adjustment guide did not resolve it; customer accepted a partial refund rather than replacement.
+CT0023,O00014,C0014,2026-05-24,chat,28,Follow-up on the same request. Agent reviewed previous notes and sent the current status.
+CT0024,O00015,C0015,2026-05-27,chat,15,Broken leg reported on arrival. Replacement scheduled. Follow-up contact because tracking link showed no movement; carrier later confirmed delivery.
+CT0025,O00015,C0015,2026-05-28,chat,15,Customer followed up asking for an update on the existing case. No new issue recorded.
+CT0026,O00015,C0015,2026-05-29,phone,11,Customer referred to the earlier conversation and asked when the next step would happen.
+CT0027,O00016,C0016,2026-05-31,email,28,Customer asked whether delivery could be held until the confirmed appointment date after an early-arrival notification. Carrier retained original slot.
+CT0028,O00017,C0017,2026-06-04,email,15,Customer asked for advice about cushions moving. Suggested positioning checks; customer requested further help after trying them.
+CT0029,O00017,C0017,2026-06-05,chat,6,Customer referred to the earlier conversation and asked when the next step would happen.
+CT0030,O00018,C0018,2026-06-08,chat,15,Customer identified missing shade fastener. Parts team sent a replacement screw; customer confirmed receipt.
+CT0031,O00018,C0018,2026-06-09,email,28,Follow-up on the same request. Agent reviewed previous notes and sent the current status.
+CT0032,O00019,C0019,2026-06-12,phone,28,Customer asked whether another matching chair was available. Shared current stock information.
+CT0033,O00020,C0020,2026-06-16,email,11,Customer reported a strong odour after unpacking. Asked about ventilation and duration; customer requested a follow-up if it did not fade.
+CT0034,O00020,C0020,2026-06-17,phone,6,Customer referred to the earlier conversation and asked when the next step would happen.
+CT0035,O00021,C0021,2026-06-20,email,22,Customer contacted us again after replacement cover appeared different from the rest of the sofa. Previous photos were not visible in the new ticket; requested upload again.
+CT0036,O00021,C0021,2026-06-21,email,22,Follow-up on the same request. Agent reviewed previous notes and sent the current status.
+CT0037,O00021,C0021,2026-06-22,phone,28,Customer followed up asking for an update on the existing case. No new issue recorded.
+CT0038,O00022,C0022,2026-06-24,email,22,Customer requested a price adjustment after a promotion started. Checked eligibility and issued the adjustment.
+CT0039,O00023,C0023,2026-06-28,chat,22,Customer asked about peeling finish. Care history and photos requested. Customer says recommended cover was used; assessment pending.
+CT0040,O00023,C0023,2026-06-29,phone,15,Follow-up on the same request. Agent reviewed previous notes and sent the current status.
+CT0041,O00024,C0024,2026-07-02,phone,6,Customer requested a return after access attempt failed. Product dimensions matched listing; stair clearance had not been checked before purchase.
+CT0042,O00024,C0024,2026-07-03,phone,6,Customer followed up asking for an update on the existing case. No new issue recorded.
+CT0043,O00025,C0025,2026-07-06,phone,6,Customer asked how to remove a coffee mark. Shared fabric care instructions and suggested testing an inconspicuous area.
+CT0044,O00026,C0026,2026-07-10,phone,15,Customer reported uneven cushion compression. Initial photos insufficient to assess; requested additional images. Customer has not replied.
+CT0045,O00026,C0026,2026-07-11,chat,28,Customer followed up asking for an update on the existing case. No new issue recorded.
+CT0046,O00027,C0027,2026-07-14,email,6,Customer called during assembly because diagrams did not match supplied parts. Correct instruction PDF emailed; customer completed assembly.
+CT0047,O00028,C0028,2026-07-18,chat,28,Customer expected a pair based on the main image. Listing quantity was one. Offered return options; customer bought a second chair.
+CT0048,O00029,C0029,2026-07-22,email,28,Customer said they scratched the top while moving it themselves. Asked to buy a repair kit; compatible kit purchased.
+CT0049,O00030,C0030,2026-07-26,chat,11,Customer sent a photo of a rough underside edge. Offered inspection; customer declined and accepted a small credit.
+CT0050,O00030,C0030,2026-07-27,email,28,Follow-up on the same request. Agent reviewed previous notes and sent the current status.
+CT0051,O00031,C0031,2026-07-30,email,28,Customer disputed delivered status. Carrier investigation opened; item delivered the next afternoon. Exact reason for premature scan unconfirmed.
+CT0052,O00031,C0031,2026-07-31,phone,8,Customer referred to the earlier conversation and asked when the next step would happen.
+CT0053,O00031,C0031,2026-08-01,phone,8,Follow-up on the same request. Agent reviewed previous notes and sent the current status.
+CT0054,O00032,C0032,2026-08-03,chat,11,Customer asked why a review invitation arrived before receipt. Confirmed order remained in transit and checked appointment.

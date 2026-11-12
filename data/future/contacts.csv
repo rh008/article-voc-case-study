@@ -1,0 +1,15 @@
+contact_id,order_id,customer_id,contact_date,channel,handling_minutes,interaction_text
+CT0055,O00033,C0033,2026-10-07,phone,28,Customer says photo upload succeeds but automated reply asks again. Agent received an empty attachment preview and escalated to platform support.
+CT0056,O00033,C0033,2026-10-08,chat,8,Follow-up on the same request. Agent reviewed previous notes and sent the current status.
+CT0057,O00033,C0033,2026-10-09,email,22,Customer referred to the earlier conversation and asked when the next step would happen.
+CT0058,O00034,C0034,2026-10-09,email,28,Customer asked if the finish changes under warm lighting. No return or quality complaint requested.
+CT0059,O00035,C0035,2026-10-11,email,11,Customer reports missing hardware after two part shipments. Packing slips show identical part code; compatibility has not been verified.
+CT0060,O00035,C0035,2026-10-12,email,28,Follow-up on the same request. Agent reviewed previous notes and sent the current status.
+CT0061,O00035,C0035,2026-10-13,phone,8,Customer followed up asking for an update on the existing case. No new issue recorded.
+CT0062,O00036,C0036,2026-10-13,chat,15,Customer says new phone number saved online but carrier messages still use previous number. Agent updated carrier record manually.
+CT0063,O00037,C0037,2026-10-15,chat,15,Customer asked if the new piece uses the same finish as last year. Shared material variation guidance.
+CT0064,O00038,C0038,2026-10-17,chat,6,Customer asked whether pet snagging is covered. Explained care guidance; requested photos to assess. No cause determined.
+CT0065,O00038,C0038,2026-10-18,chat,6,Customer followed up asking for an update on the existing case. No new issue recorded.
+CT0066,O00039,C0039,2026-10-19,phone,11,Customer requested compensation for lost wages after missed delivery. Delivery fee refunded; lost wage reimbursement declined under current policy.
+CT0067,O00039,C0039,2026-10-20,email,8,Follow-up on the same request. Agent reviewed previous notes and sent the current status.
+CT0068,O00040,C0040,2026-10-21,email,22,Customer withdrew a previously requested preference return before collection. Item retained; no refund processed.

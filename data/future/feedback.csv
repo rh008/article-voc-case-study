@@ -1,0 +1,35 @@
+feedback_id,source,source_record_id,submitted_at,order_id,customer_id,rating,rating_scale_max,text
+F0111,product_review,SRC0111,2026-10-12,O00033,C0033,2,5,"Love the chair, hate the loop. Your bot keeps telling me to upload the same picture."
+F0112,post_delivery_survey,SRC0112,2026-10-08,O00033,C0033,,,The parcel arrived fine. Getting help afterwards has been a dead end.
+F0113,customer_care,CT0055,2026-10-07,O00033,C0033,,,Customer says photo upload succeeds but automated reply asks again. Agent received an empty attachment preview and escalated to platform support.
+F0114,claim,CL0033,2026-10-07,O00033,C0033,,,Loose arm reported. Evidence inaccessible in support interface; assessment pending.
+F0115,product_review,SRC0115,2026-10-14,O00034,C0034,4,5,"The oak looks good. In my evening light it is orange, but in daylight it is perfect."
+F0116,post_delivery_survey,SRC0116,2026-10-10,O00034,C0034,,,Delivery team was friendly.
+F0117,customer_care,CT0058,2026-10-09,O00034,C0034,,,Customer asked if the finish changes under warm lighting. No return or quality complaint requested.
+F0118,product_review,SRC0118,2026-10-16,O00035,C0035,1,5,Do not replace it again unless someone checks the part first.
+F0119,post_delivery_survey,SRC0119,2026-10-12,O00035,C0035,,,"Third visit, same tiny part missing. Driver was lovely."
+F0120,customer_care,CT0059,2026-10-11,O00035,C0035,,,Customer reports missing hardware after two part shipments. Packing slips show identical part code; compatibility has not been verified.
+F0121,claim,CL0035,2026-10-11,O00035,C0035,,,Third missing-hardware contact. Verified part kit dispatched after manual check; previous shipments did not resolve issue.
+F0122,product_review,SRC0122,2026-10-18,,C0036,2,5,Please stop sending delivery texts to my old number. I updated it twice.
+F0123,post_delivery_survey,SRC0123,2026-10-14,O00036,C0036,,,I almost missed the appointment because the updates went elsewhere.
+F0124,customer_care,CT0062,2026-10-13,O00036,C0036,,,Customer says new phone number saved online but carrier messages still use previous number. Agent updated carrier record manually.
+F0125,product_review,SRC0125,2026-10-20,O00037,C0037,5,5,Still happy a year later. Ordered the matching one for the other room.
+F0126,post_delivery_survey,SRC0126,2026-10-16,O00037,C0037,,,The second order was just as smooth.
+F0127,customer_care,CT0063,2026-10-15,O00037,C0037,,,Customer asked if the new piece uses the same finish as last year. Shared material variation guidance.
+F0128,product_review,SRC0128,2026-10-22,O00038,C0038,2,5,The fabric snags whenever the cat walks on it. I picked the performance fabric for this reason.
+F0129,post_delivery_survey,SRC0129,2026-10-18,O00038,C0038,,,No delivery problems.
+F0130,customer_care,CT0064,2026-10-17,O00038,C0038,,,Customer asked whether pet snagging is covered. Explained care guidance; requested photos to assess. No cause determined.
+F0131,claim,CL0038,2026-10-17,O00038,C0038,,,Fabric snagging reported with pet use. Assessment pending; no coverage decision.
+F0132,product_review,SRC0132,2026-10-24,O00039,C0039,3,5,"It finally got here. Love the sofa, but taking two mornings off work was expensive."
+F0133,post_delivery_survey,SRC0133,2026-10-20,O00039,C0039,,,First appointment missed. Second one was on time.
+F0134,customer_care,CT0066,2026-10-19,O00039,C0039,,,Customer requested compensation for lost wages after missed delivery. Delivery fee refunded; lost wage reimbursement declined under current policy.
+F0135,claim,CL0039,2026-10-19,O00039,C0039,,,Delivery fee refunded following missed appointment. Customer disputes adequacy of remedy.
+F0136,product_review,SRC0136,2026-10-26,O00040,C0040,5,5,Can you cancel the return? We moved it to the bedroom and now we love it.
+F0137,post_delivery_survey,SRC0137,2026-10-22,O00040,C0040,,,"Collection was cancelled quickly, thanks."
+F0138,customer_care,CT0068,2026-10-21,O00040,C0040,,,Customer withdrew a previously requested preference return before collection. Item retained; no refund processed.
+F0161,customer_care,CT0056,2026-10-08,O00033,C0033,,,Follow-up on the same request. Agent reviewed previous notes and sent the current status.
+F0162,customer_care,CT0057,2026-10-09,O00033,C0033,,,Customer referred to the earlier conversation and asked when the next step would happen.
+F0163,customer_care,CT0060,2026-10-12,O00035,C0035,,,Follow-up on the same request. Agent reviewed previous notes and sent the current status.
+F0164,customer_care,CT0061,2026-10-13,O00035,C0035,,,Customer followed up asking for an update on the existing case. No new issue recorded.
+F0165,customer_care,CT0065,2026-10-18,O00038,C0038,,,Customer followed up asking for an update on the existing case. No new issue recorded.
+F0166,customer_care,CT0067,2026-10-20,O00039,C0039,,,Follow-up on the same request. Agent reviewed previous notes and sent the current status.

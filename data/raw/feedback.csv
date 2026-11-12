@@ -1,0 +1,145 @@
+feedback_id,source,source_record_id,submitted_at,order_id,customer_id,rating,rating_scale_max,text
+F0001,product_review,SRC0001,2026-04-06,O00001,C0001,4,5,"Love the colour. The seat is firmer than I expected, but it has softened a little after two weeks."
+F0002,post_delivery_survey,SRC0002,2026-04-02,O00001,C0001,,,Easy to book and they arrived within the window. Still deciding about the comfort.
+F0003,customer_care,CT0001,2026-04-01,O00001,C0001,,,Customer asked whether the seat cushions normally soften with use. Sent care information; no return requested.
+F0004,product_review,SRC0004,2026-04-10,O00002,C0002,3,5,Beautiful table but one corner was crushed when we opened it. Replacement top looks good.
+F0005,post_delivery_survey,SRC0005,2026-04-06,O00002,C0002,,,The people on the phone were kind. Having two giant boxes in the hall for another week was less fun.
+F0006,customer_care,CT0002,2026-04-05,O00002,C0002,,,Customer sent photos of a dented tabletop. Replacement approved. Customer called again to ask when the old top would be collected.
+F0007,claim,CL0002,2026-04-05,O00002,C0002,,,Corner of tabletop compressed. Photos show torn outer carton in the same location. Replacement top shipped; original collected.
+F0008,product_review,SRC0008,2026-04-14,O00003,C0003,5,5,Looks just like the photos and fits our tiny dining area.
+F0009,post_delivery_survey,SRC0009,2026-04-10,O00003,C0003,,,"Five stars for the delivery crew, they carried it up carefully."
+F0010,customer_care,CT0004,2026-04-09,O00003,C0003,,,Asked for an electronic copy of the invoice for a moving expense claim. Invoice provided.
+F0011,product_review,SRC0011,2026-04-18,O00004,C0004,2,5,The chair is fine. Getting it here took three appointments.
+F0012,post_delivery_survey,SRC0012,2026-04-14,O00004,C0004,,,First slot was cancelled that morning. Second time nobody came. Third crew was great.
+F0013,customer_care,CT0005,2026-04-13,O00004,C0004,,,Customer contacted us twice about rescheduled delivery. Carrier could not confirm why the second appointment was missed. Refunded delivery fee.
+F0014,claim,CL0004,2026-04-13,O00004,C0004,,,Delivery fee reimbursement requested following two missed appointments. Fee refunded; no product replacement.
+F0015,product_review,SRC0015,2026-04-22,O00005,C0005,5,5,"Please cancel this one, I ordered the bigger version instead."
+F0016,customer_care,CT0008,2026-04-17,O00005,C0005,,,Customer requested cancellation of the smaller item after ordering a larger version from our store. Warehouse confirmed shipment had not started.
+F0017,product_review,SRC0017,2026-04-26,O00006,C0006,3,5,"The fabric is much warmer in my room than on my phone. Nothing wrong with it, just not for me."
+F0018,post_delivery_survey,SRC0018,2026-04-22,O00006,C0006,,,Delivery was smooth. Wish I had ordered a swatch first.
+F0019,customer_care,CT0009,2026-04-21,O00006,C0006,,,Customer requested return because colour did not suit the room. Offered swatches; customer chose a return under the standard policy.
+F0020,claim,CL0006,2026-04-21,O00006,C0006,,,Return requested: colour preference. Item inspected on collection; no damage observed. Standard return fee applied.
+F0021,product_review,SRC0021,2026-04-30,,C0007,2,5,Six weeks in and a seam on the arm has opened. We barely use this room.
+F0022,post_delivery_survey,SRC0022,2026-04-26,O00007,C0007,,,No issue on delivery. This happened later.
+F0023,customer_care,CT0011,2026-04-25,O00007,C0007,,,Customer reported stitching coming apart. Requested a close-up photo and order number; customer replied with photos the next day.
+F0024,claim,CL0007,2026-04-25,O00007,C0007,,,Open seam on outer arm after six weeks. Photo reviewed; repair appointment approved.
+F0025,product_review,SRC0025,2026-05-04,O00008,C0008,5,5,Perfect for the office. Assembly took me about 15 minutes.
+F0026,post_delivery_survey,SRC0026,2026-04-30,O00008,C0008,,,"Clear updates, no problems."
+F0027,customer_care,CT0013,2026-04-29,O00008,C0008,,,Customer asked if replacement felt pads are sold separately. Sent compatible options.
+F0028,product_review,SRC0028,2026-05-08,O00009,C0009,2,5,"My refund did arrive, eventually. I had to ask three times."
+F0029,post_delivery_survey,SRC0029,2026-05-04,O00009,C0009,,,Pickup was on time. Nobody could tell me where the refund was.
+F0030,customer_care,CT0014,2026-05-03,O00009,C0009,,,Customer followed up on returned item three times. Warehouse receipt had not synced to the refund queue. Refund issued after manual verification.
+F0031,claim,CL0009,2026-05-03,O00009,C0009,,,Returned item received at warehouse. Refund released manually after receipt reconciliation.
+F0032,product_review,SRC0032,2026-05-12,O00010,C0010,1,5,The website said it was in stock. Then the estimate moved by a month.
+F0033,customer_care,CT0017,2026-05-07,O00010,C0010,,,Customer asked to cancel after shipment estimate changed. Offered an alternative in stock; customer declined and requested a refund.
+F0034,product_review,SRC0034,2026-05-16,O00011,C0011,4,5,"Great sofa, but the boxes were enormous. Our building would not take them."
+F0035,post_delivery_survey,SRC0035,2026-05-12,O00011,C0011,,,Crew was polite. I thought taking the cardboard away was included.
+F0036,customer_care,CT0018,2026-05-11,O00011,C0011,,,Customer asked for packaging removal. Order was booked with doorstep delivery; explained service options. Customer said the wording at checkout was unclear.
+F0037,product_review,SRC0037,2026-05-20,O00012,C0012,2,5,The leg holes did not line up. My partner made it work but it should not take that much effort.
+F0038,post_delivery_survey,SRC0038,2026-05-16,O00012,C0012,,,Arrived on time and undamaged as far as we could see.
+F0039,customer_care,CT0019,2026-05-15,O00012,C0012,,,Customer said mounting holes appeared misaligned. Asked for photos before advising any modifications. Customer later said they had assembled it themselves.
+F0040,claim,CL0012,2026-05-15,O00012,C0012,,,Assembly difficulty reported. Photos inconclusive; customer declined a service visit after completing assembly. Goodwill credit issued.
+F0041,product_review,SRC0041,2026-05-24,O00013,C0013,5,5,Lovely wood grain. There is a knot on ours that I actually like.
+F0042,post_delivery_survey,SRC0042,2026-05-20,O00013,C0013,,,"All good, thank you."
+F0043,customer_care,CT0021,2026-05-19,O00013,C0013,,,Customer asked if the dark patch in the wood was normal. Shared natural material guidance; customer said they liked it.
+F0044,product_review,SRC0044,2026-05-28,O00014,C0014,2,5,The drawer catches every time. We kept it because sending it back seemed exhausting.
+F0045,post_delivery_survey,SRC0045,2026-05-24,O00014,C0014,,,Delivery itself was excellent.
+F0046,customer_care,CT0022,2026-05-23,O00014,C0014,,,Customer reported drawer resistance. Adjustment guide did not resolve it; customer accepted a partial refund rather than replacement.
+F0047,claim,CL0014,2026-05-23,O00014,C0014,,,Drawer remains difficult to open after adjustment. Customer accepted a partial refund and retained item.
+F0048,product_review,SRC0048,2026-06-01,O00015,C0015,4,5,I love it now. The first one had a broken leg and the replacement took a while.
+F0049,post_delivery_survey,SRC0049,2026-05-28,O00015,C0015,,,Thank you to Maya for sorting it out. The experience before she helped was a mess.
+F0050,customer_care,CT0024,2026-05-27,O00015,C0015,,,Broken leg reported on arrival. Replacement scheduled. Follow-up contact because tracking link showed no movement; carrier later confirmed delivery.
+F0051,claim,CL0015,2026-05-27,O00015,C0015,,,Broken chair leg on arrival. Carton condition not recorded. Full replacement shipped; damaged unit collected.
+F0052,product_review,SRC0052,2026-06-05,O00016,C0016,5,5,"Exactly what we wanted, would buy again."
+F0053,post_delivery_survey,SRC0053,2026-06-01,O00016,C0016,,,It came earlier than expected. A heads up would have helped because we were at work.
+F0054,customer_care,CT0027,2026-05-31,O00016,C0016,,,Customer asked whether delivery could be held until the confirmed appointment date after an early-arrival notification. Carrier retained original slot.
+F0055,product_review,SRC0055,2026-06-09,O00017,C0017,3,5,The cushions slide forward constantly. Maybe we are sitting on it wrong?
+F0056,post_delivery_survey,SRC0056,2026-06-05,O00017,C0017,,,No complaints about the delivery.
+F0057,customer_care,CT0028,2026-06-04,O00017,C0017,,,Customer asked for advice about cushions moving. Suggested positioning checks; customer requested further help after trying them.
+F0058,claim,CL0017,2026-06-04,O00017,C0017,,,Cushion movement persists after advice. Technician visit approved; outcome pending.
+F0059,product_review,SRC0059,2026-06-13,O00018,C0018,4,5,Nice lamp. It arrived without the little screw that holds the shade.
+F0060,post_delivery_survey,SRC0060,2026-06-09,O00018,C0018,,,"Small missing part, not worth sending the whole thing back."
+F0061,customer_care,CT0030,2026-06-08,O00018,C0018,,,Customer identified missing shade fastener. Parts team sent a replacement screw; customer confirmed receipt.
+F0062,claim,CL0018,2026-06-08,O00018,C0018,,,Missing shade fastener on unpacking. Small part dispatched by parcel.
+F0063,product_review,SRC0063,2026-06-17,,C0019,5,5,I bought this after seeing it at a friend’s place. Happy with it.
+F0064,post_delivery_survey,SRC0064,2026-06-13,O00019,C0019,,,Fast and straightforward.
+F0065,customer_care,CT0032,2026-06-12,O00019,C0019,,,Customer asked whether another matching chair was available. Shared current stock information.
+F0066,product_review,SRC0066,2026-06-21,O00020,C0020,3,5,Three stars because I cannot get rid of the smell yet. It looks lovely.
+F0067,post_delivery_survey,SRC0067,2026-06-17,O00020,C0020,,,I have left the windows open for days.
+F0068,customer_care,CT0033,2026-06-16,O00020,C0020,,,Customer reported a strong odour after unpacking. Asked about ventilation and duration; customer requested a follow-up if it did not fade.
+F0069,claim,CL0020,2026-06-16,O00020,C0020,,,Odour reported after unpacking. No inspection completed. Case remains open awaiting customer update.
+F0070,product_review,SRC0070,2026-06-25,O00021,C0021,1,5,The replacement cover is the wrong shade too. I am tired of explaining this.
+F0071,post_delivery_survey,SRC0071,2026-06-21,O00021,C0021,,,"The second delivery was on time, but it did not solve anything."
+F0072,customer_care,CT0035,2026-06-20,O00021,C0021,,,Customer contacted us again after replacement cover appeared different from the rest of the sofa. Previous photos were not visible in the new ticket; requested upload again.
+F0073,claim,CL0021,2026-06-20,O00021,C0021,,,Replacement cover colour mismatch reported. Second replacement cover approved; original issue not resolved.
+F0074,product_review,SRC0074,2026-06-29,O00022,C0022,4,5,Good quality for the price. The sale started a few days after I bought it though.
+F0075,post_delivery_survey,SRC0075,2026-06-25,O00022,C0022,,,Fine.
+F0076,customer_care,CT0038,2026-06-24,O00022,C0022,,,Customer requested a price adjustment after a promotion started. Checked eligibility and issued the adjustment.
+F0077,product_review,SRC0077,2026-07-03,O00023,C0023,2,5,The outdoor finish is peeling after one season. It has been under a covered patio.
+F0078,post_delivery_survey,SRC0078,2026-06-29,O00023,C0023,,,Delivery was ages ago and was fine.
+F0079,customer_care,CT0039,2026-06-28,O00023,C0023,,,Customer asked about peeling finish. Care history and photos requested. Customer says recommended cover was used; assessment pending.
+F0080,claim,CL0023,2026-06-28,O00023,C0023,,,Finish peeling reported. Photos received; cause and warranty eligibility not yet determined. No remedy approved.
+F0081,product_review,SRC0081,2026-07-07,O00024,C0024,3,5,Really comfortable. Wish the measurements included the space needed behind it.
+F0082,post_delivery_survey,SRC0082,2026-07-03,O00024,C0024,,,Crew could not get it around the stair corner. They were patient about it.
+F0083,customer_care,CT0041,2026-07-02,O00024,C0024,,,Customer requested a return after access attempt failed. Product dimensions matched listing; stair clearance had not been checked before purchase.
+F0084,claim,CL0024,2026-07-02,O00024,C0024,,,Failed access at delivery. Item returned unopened. Standard return fee applied.
+F0085,product_review,SRC0085,2026-07-11,O00025,C0025,5,5,We have two of these now. Both are holding up well.
+F0086,post_delivery_survey,SRC0086,2026-07-07,O00025,C0025,,,Very easy the second time around.
+F0087,customer_care,CT0043,2026-07-06,O00025,C0025,,,Customer asked how to remove a coffee mark. Shared fabric care instructions and suggested testing an inconspicuous area.
+F0088,product_review,SRC0088,2026-07-15,O00026,C0026,2,5,One cushion is flatter than the other after a month. Hard to tell in a picture.
+F0089,post_delivery_survey,SRC0089,2026-07-11,O00026,C0026,,,The original delivery was fine.
+F0090,customer_care,CT0044,2026-07-10,O00026,C0026,,,Customer reported uneven cushion compression. Initial photos insufficient to assess; requested additional images. Customer has not replied.
+F0091,claim,CL0026,2026-07-10,O00026,C0026,,,Uneven cushion compression reported. Awaiting additional evidence; no decision recorded.
+F0092,product_review,SRC0092,2026-07-19,O00027,C0027,3,5,Nice desk but the instruction sheet was for a different model.
+F0093,post_delivery_survey,SRC0093,2026-07-15,O00027,C0027,,,Delivery was fine; setting it up was the frustrating part.
+F0094,customer_care,CT0046,2026-07-14,O00027,C0027,,,Customer called during assembly because diagrams did not match supplied parts. Correct instruction PDF emailed; customer completed assembly.
+F0095,product_review,SRC0095,2026-07-23,,C0028,3,5,I thought this came with two chairs. Apparently that was just the lifestyle photo.
+F0096,post_delivery_survey,SRC0096,2026-07-19,O00028,C0028,,,Arrived when promised.
+F0097,customer_care,CT0047,2026-07-18,O00028,C0028,,,Customer expected a pair based on the main image. Listing quantity was one. Offered return options; customer bought a second chair.
+F0098,product_review,SRC0098,2026-07-27,O00029,C0029,5,5,Amazing service after I scratched it moving house. They helped me find a touch-up kit.
+F0099,post_delivery_survey,SRC0099,2026-07-23,O00029,C0029,,,Original delivery was good.
+F0100,customer_care,CT0048,2026-07-22,O00029,C0029,,,Customer said they scratched the top while moving it themselves. Asked to buy a repair kit; compatible kit purchased.
+F0101,product_review,SRC0101,2026-07-31,O00030,C0030,4,5,"The finish has a rough patch on the underside. You never see it, so we kept it."
+F0102,post_delivery_survey,SRC0102,2026-07-27,O00030,C0030,,,Everything arrived together.
+F0103,customer_care,CT0049,2026-07-26,O00030,C0030,,,Customer sent a photo of a rough underside edge. Offered inspection; customer declined and accepted a small credit.
+F0104,claim,CL0030,2026-07-26,O00030,C0030,,,Rough unfinished edge on underside reported. Customer retained item with goodwill credit; no inspection.
+F0105,product_review,SRC0105,2026-08-04,O00031,C0031,2,5,Tracking said delivered but it was not here. It turned up the next day.
+F0106,post_delivery_survey,SRC0106,2026-07-31,O00031,C0031,,,Nobody had an answer when I called. A neighbour eventually told me which truck came.
+F0107,customer_care,CT0051,2026-07-30,O00031,C0031,,,Customer disputed delivered status. Carrier investigation opened; item delivered the next afternoon. Exact reason for premature scan unconfirmed.
+F0108,product_review,SRC0108,2026-08-08,O00032,C0032,5,5,"Comfortable and looks great. The review reminder arrived before the sofa did, which was confusing."
+F0109,post_delivery_survey,SRC0109,2026-08-04,O00032,C0032,,,The actual delivery went well.
+F0110,customer_care,CT0054,2026-08-03,O00032,C0032,,,Customer asked why a review invitation arrived before receipt. Confirmed order remained in transit and checked appointment.
+F0139,customer_care,CT0003,2026-04-06,O00002,C0002,,,Customer referred to the earlier conversation and asked when the next step would happen.
+F0140,customer_care,CT0006,2026-04-14,O00004,C0004,,,Customer followed up asking for an update on the existing case. No new issue recorded.
+F0141,customer_care,CT0007,2026-04-15,O00004,C0004,,,Follow-up on the same request. Agent reviewed previous notes and sent the current status.
+F0142,customer_care,CT0010,2026-04-22,O00006,C0006,,,Follow-up on the same request. Agent reviewed previous notes and sent the current status.
+F0143,customer_care,CT0012,2026-04-26,O00007,C0007,,,Customer referred to the earlier conversation and asked when the next step would happen.
+F0144,customer_care,CT0015,2026-05-04,O00009,C0009,,,Customer followed up asking for an update on the existing case. No new issue recorded.
+F0145,customer_care,CT0016,2026-05-05,O00009,C0009,,,Follow-up on the same request. Agent reviewed previous notes and sent the current status.
+F0146,customer_care,CT0020,2026-05-16,O00012,C0012,,,Follow-up on the same request. Agent reviewed previous notes and sent the current status.
+F0147,customer_care,CT0023,2026-05-24,O00014,C0014,,,Follow-up on the same request. Agent reviewed previous notes and sent the current status.
+F0148,customer_care,CT0025,2026-05-28,O00015,C0015,,,Customer followed up asking for an update on the existing case. No new issue recorded.
+F0149,customer_care,CT0026,2026-05-29,O00015,C0015,,,Customer referred to the earlier conversation and asked when the next step would happen.
+F0150,customer_care,CT0029,2026-06-05,O00017,C0017,,,Customer referred to the earlier conversation and asked when the next step would happen.
+F0151,customer_care,CT0031,2026-06-09,O00018,C0018,,,Follow-up on the same request. Agent reviewed previous notes and sent the current status.
+F0152,customer_care,CT0034,2026-06-17,O00020,C0020,,,Customer referred to the earlier conversation and asked when the next step would happen.
+F0153,customer_care,CT0036,2026-06-21,O00021,C0021,,,Follow-up on the same request. Agent reviewed previous notes and sent the current status.
+F0154,customer_care,CT0037,2026-06-22,O00021,C0021,,,Customer followed up asking for an update on the existing case. No new issue recorded.
+F0155,customer_care,CT0040,2026-06-29,O00023,C0023,,,Follow-up on the same request. Agent reviewed previous notes and sent the current status.
+F0156,customer_care,CT0042,2026-07-03,O00024,C0024,,,Customer followed up asking for an update on the existing case. No new issue recorded.
+F0157,customer_care,CT0045,2026-07-11,O00026,C0026,,,Customer followed up asking for an update on the existing case. No new issue recorded.
+F0158,customer_care,CT0050,2026-07-27,O00030,C0030,,,Follow-up on the same request. Agent reviewed previous notes and sent the current status.
+F0159,customer_care,CT0052,2026-07-31,O00031,C0031,,,Customer referred to the earlier conversation and asked when the next step would happen.
+F0160,customer_care,CT0053,2026-08-01,O00031,C0031,,,Follow-up on the same request. Agent reviewed previous notes and sent the current status.
+F0167,product_review,EXT0167,2026-09-20,,,3,5,Fine.
+F0168,post_delivery_survey,EXT0168,2026-09-20,,,,,
+F0169,product_review,EXT0169,2026-09-20,,,4,5,Delivery: 5/5. Product: not sure yet.
+F0170,customer_care,EXT0170,2026-09-20,,,,,Please cancel it.
+F0171,customer_care,EXT0171,2026-09-20,,,,,Can you send the dimensions in centimetres?
+F0172,post_delivery_survey,EXT0172,2026-09-20,,,,,The survey link would not load on my phone.
+F0173,product_review,EXT0173,2026-09-20,,,3,5,Have not opened the box yet.
+F0174,customer_care,EXT0174,2026-09-20,,,,,"Thanks, that solved it!"
+F0175,post_delivery_survey,EXT0175,2026-09-20,,,,,N/A
+F0176,product_review,EXT0176,2026-09-20,,,1,5,I need help with a purchase from a different shop.
+F0177,post_delivery_survey,SRC0002,2026-04-02,O00001,C0001,,,Easy to book and they arrived within the window. Still deciding about the comfort.
+F0178,post_delivery_survey,SRC0012,2026-04-14,O00004,C0004,,,First slot was cancelled that morning. Second time nobody came. Third crew was great.
