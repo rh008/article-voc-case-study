@@ -81,3 +81,13 @@ Blank workspace for your own reasoning. Add entries only as you make decisions.
 - Alternative considered / trade-off: Deduplicating by text would reduce boilerplate volume but would erase distinct operational touchpoints. Treating every repeated row as an independent issue would inflate incident and theme frequency.
 - Remaining uncertainty: Identical wording could reflect templates, separate legitimate follow-ups, or an export process not fully represented in the sandbox. The exact incident relationship must be resolved at the journey or source-record grain, not from text equality alone.
 - What would cause me to revise this: Source-system evidence that any records are duplicate exports, or a later analysis definition that intentionally excludes template-like summaries from its population.
+
+## Exploratory global-sentiment pilot and scope decision
+
+- Date / version: 2026-11-14 / sentiment pilot v1
+- Question or ambiguity: Should the exploratory global-sentiment workflow be expanded to all 67 direct-VoC records before taxonomy design?
+- Evidence inspected: A reproducible pilot sampled five product reviews and five post-delivery surveys from ten distinct journey proxies. The model produced categorical sentiment, polarity, verbatim evidence, and rationale without ratings or journey context. Human review exposed boundary questions involving mixed versus neutral sentiment, factual expected-service outcomes, cancellation requests, and polarity intensity.
+- Decision and reason: Finalize the ten pilot records with adjudicated human labels, exact evidence, and rationale, but do not expand global-sentiment review to all 67 direct-VoC records at this stage. Treat sentiment as an attribute that may later accompany taxonomy labels, not as a taxonomy branch or a prerequisite for taxonomy discovery. Move next to taxonomy design because identifying what customers discuss is more actionable for the learning objective than scaling a single global sentiment label.
+- Alternative considered / trade-off: Running and reviewing all 67 records could provide a larger sentiment distribution and more prompt feedback, but without a defined business use case or held-out evaluation set it would add review effort without establishing model accuracy or an actionable taxonomy.
+- Remaining uncertainty: The pilot is too small to estimate sentiment prevalence or model performance, and it did not test an `insufficient_evidence` example. The numeric polarity scale remains a heuristic rather than a calibrated measure.
+- What would cause me to revise this: A later business question requiring sentiment monitoring, aspect-level sentiment, escalation prioritization, or formal model evaluation against journey-grouped human labels.
