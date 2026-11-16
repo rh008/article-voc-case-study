@@ -1,0 +1,20 @@
+"label_id","parent_category","leaf_label","human_support","model_support","true_positive","false_positive","false_negative","precision","recall","f1"
+"C01","Customer Care","Agent interaction quality",0,0,0,0,0,,,
+"C02","Product Experience","Cushion slippage",0,0,0,0,0,,,
+"C03","Delivery","Delivery access constraint",0,0,0,0,0,,,
+"C04","Delivery","Delivery crew performance",2,2,2,0,0,1,1,1
+"C05","Delivery","Inaccurate delivery update",0,0,0,0,0,,,
+"C06","Delivery","Third-party information reliance",0,0,0,0,0,,,
+"C08","Shopping Experience","Product measurement information insufficiency",0,0,0,0,0,,,
+"C09","Delivery","No delivery issue reported",1,1,1,0,0,1,1,1
+"C10","Delivery","Post-delivery packaging storage burden",2,2,2,0,0,1,1,1
+"C11","Shopping Experience","Post-purchase price concern",0,0,0,0,0,,,
+"C12","Product Experience","Product aesthetic",2,2,2,0,0,1,1,1
+"C13","Product Experience","Product comfort",0,0,0,0,0,,,
+"C14","Product Experience","Damage discovered during unboxing",0,0,0,0,0,,,
+"C15","Product Experience","Product durability",0,0,0,0,0,,,
+"C16","Product Experience","Product value perception",0,0,0,0,0,,,
+"C17","Customer Care","Replacement outcome",0,0,0,0,0,,,
+"C18","Shopping Experience","Stock availability mismatch",0,0,0,0,0,,,
+"C19","Feedback Collection","Survey loading failure",0,0,0,0,0,,,
+"C20","Customer Care","Unresolved customer request",0,0,0,0,0,,,

@@ -1,0 +1,11 @@
+feedback_id,raw_human_label_ids,model_label_ids,adjudicated_label_ids,adjudicated_unknown_or_gap,decision,rationale,taxonomy_gap_candidate
+F0008,C12,C12,C12,Yes,Confirm,"C12 is supported by appearance language; product size or space fit is a separate uncovered aspect.",Product size or space fit
+F0009,C04,C04,C04,No,Confirm,Delivery crew conduct is explicitly supported.,
+F0034,"C10; C16",C10,C10,No,Revise human label,"C10 is supported. C16 requires an explicit price-to-quality or value comparison; generic praise is sentiment rather than value perception.",
+F0035,"C10; C04","C04; C10","C04; C10",No,Confirm,Crew conduct and packaging-removal burden are separately supported.,
+F0066,C12,C12,C12,Yes,Confirm,"C12 is supported; product odor is a distinct uncovered product experience.",Product odor or off-gassing
+F0067,,,,Yes,Confirm no active label,"At feedback-record grain the text does not state why the windows were open. Do not infer odor from another journey record.",Insufficient record-level context
+F0059,C16,,,Yes,Revise human label,"C16 is not supported because price or value is absent. The missing screw is an uncovered product-completeness issue.",Missing product component
+F0060,,,,Yes,Confirm no active label,The missing part is uncovered by v0.1.,Missing product component
+F0095,C16,,,Yes,Revise human label,"C16 is not supported because price or value is absent. The evidence concerns expectations created by product imagery and included items.",Product imagery or included-items mismatch
+F0096,C09,C09,C09,No,Revise gap flag,"C09 already covers an explicitly successful delivery outcome. Text taxonomy need not duplicate a structured on-time-delivery KPI.",

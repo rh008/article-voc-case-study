@@ -121,3 +121,21 @@ Blank workspace for your own reasoning. Add entries only as you make decisions.
 - Alternative considered / trade-off: A smaller three-parent structure was simpler but grouped unrelated customer-care, availability, and survey-collection topics under CS Operations. A more detailed hierarchy could improve ownership precision but would overfit this small synthetic discovery sample.
 - Remaining uncertainty: Taxonomy v0.1 has not yet been evaluated on fresh journey-grouped records. Its coverage, boundary clarity, and model reproducibility cannot be inferred from the discovery examples used to design it.
 - What would cause me to revise this: Repeated human-model disagreement, low label coverage, overlapping definitions, a high unknown rate, or new customer language that does not fit an existing concept.
+
+## Taxonomy v0.1 evaluation and v0.2 iteration
+
+- Date / version: 2026-11-16 / taxonomy evaluation v0.1 and taxonomy v0.2
+- Question or ambiguity: Did v0.1 provide clear classifier boundaries and sufficient coverage on fresh direct-VoC journeys?
+- Evidence inspected: Ten direct-VoC records from five randomly selected fresh journey groups, blind human labels, separate model outputs, exact evidence, reviewer notes, raw and adjudicated comparisons, and unknown/gap flags.
+- Decision and reason: Preserve the raw human review, then record a separate approved adjudication. Three uses of `C16 Product value perception` were removed because price-to-value evidence was absent, and three gap flags were corrected. The adjudicated sample achieved complete human-model agreement for the active labels that appeared, while both reviewers identified a 60% unknown/gap rate. Treat this as evidence that represented label boundaries were clear in this small sample but v0.1 coverage was narrow.
+- Alternative considered / trade-off: Reporting only the raw 0.824 micro-F1 would mix annotation-boundary corrections with model error. Reporting the adjudicated 1.00 metrics without the raw review would hide the learning process and overstate confidence.
+- Remaining uncertainty: The sample contains only ten records, five journeys, and four of nineteen active v0.1 labels. The same interactive model helped draft the taxonomy and review adjudication, so the result is not an independent production benchmark.
+- What would cause me to revise this: A new journey-grouped holdout, a second independent annotator, lower per-label performance, or additional feedback that changes the value of the provisional concepts.
+
+- Date / version: 2026-11-16 / taxonomy v0.2
+- Question or ambiguity: Which uncovered topics should become provisional concepts rather than be forced into existing labels?
+- Evidence inspected: `F0008`, `F0066`, `F0059`, `F0060`, and `F0095`, with `F0067` retained as insufficient at feedback-record grain.
+- Decision and reason: Add four provisional concepts: Product size or space fit; Product odor or off-gassing; Missing product component; and Product imagery or included-items mismatch. Keep them provisional because each is supported by only one held-out journey, although each has a plausible action owner and business use.
+- Alternative considered / trade-off: Leaving all four in an unknown bucket would avoid overfitting but would not demonstrate how coverage evidence feeds taxonomy iteration. Treating them as fully validated would overstate the synthetic sample.
+- Remaining uncertainty: The additions have not been tested on a new holdout and should not be included in a production performance claim.
+- What would cause me to revise this: New examples that validate, broaden, merge, split, or retire a provisional label.
