@@ -111,3 +111,13 @@ Blank workspace for your own reasoning. Add entries only as you make decisions.
 - Alternative considered / trade-off: Continuing to refine wording could improve consistency at the margins, but it would delay the main learning objective. Moving forward now allows definitions, inclusion rules, and exclusion rules to expose which names or grains still need revision through use.
 - Remaining uncertainty: `P2-08` supports an observed stock-availability mismatch, not a verified inventory or availability-system error. The 20 concepts come from a small synthetic sample and are not an exhaustive representation of Article customers or operations.
 - What would cause me to revise this: Ambiguous application during taxonomy design or testing, additional direct-VoC evidence that requires a merge or split, or later operational context that changes the appropriate concept grain.
+
+## Taxonomy v0.1 design approval
+
+- Date / version: 2026-11-16 / taxonomy v0.1
+- Question or ambiguity: How should the 20 consolidated concepts be organized into an actionable first taxonomy while keeping topic, sentiment, ownership, and data quality distinct?
+- Evidence inspected: The reviewed Pass 2 concepts, their supporting feedback excerpts and journey IDs, Rui's proposed parent and leaf groupings, and definition-level boundary review.
+- Decision and reason: Approve a five-parent working hierarchy covering Customer Care, Delivery, Product Experience, Shopping Experience, and Feedback Collection. Retain 19 concepts as testable taxonomy labels and defer `low_information_survey_response` as a data-quality or eligibility flag. Preserve definitions, inclusion rules, exclusion rules, likely owners, ambiguity notes, and source record IDs for each concept. Rui explicitly approved the five remaining boundary decisions before the version was marked ready to test.
+- Alternative considered / trade-off: A smaller three-parent structure was simpler but grouped unrelated customer-care, availability, and survey-collection topics under CS Operations. A more detailed hierarchy could improve ownership precision but would overfit this small synthetic discovery sample.
+- Remaining uncertainty: Taxonomy v0.1 has not yet been evaluated on fresh journey-grouped records. Its coverage, boundary clarity, and model reproducibility cannot be inferred from the discovery examples used to design it.
+- What would cause me to revise this: Repeated human-model disagreement, low label coverage, overlapping definitions, a high unknown rate, or new customer language that does not fit an existing concept.
